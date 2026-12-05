@@ -1,0 +1,20 @@
+# SQL Server backup & data files
+*.bak
+*.trn
+*.mdf
+*.ldf
+*.ndf
+
+# Archives & temporary files
+*.zip
+*.rar
+*.7z
+*.tmp
+*.log
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.suo
+*.user
