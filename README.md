@@ -4,7 +4,7 @@ Hệ thống cơ sở dữ liệu giao dịch (OLTP) xây dựng hoàn toàn b�
 
 ## Công nghệ
 
-- Microsoft SQL Server 2022
+- Microsoft SQL Server 2025
 - T-SQL
 - SQL Server Management Studio 
 
