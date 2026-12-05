@@ -1,7 +1,7 @@
 # Business Requirements Document (BRD) — Mini ERP SQL Server
 
 **Phiên bản:** 1.0  
-**Hệ quản trị CSDL:** Microsoft SQL Server 2022 Developer Edition  
+**Hệ quản trị CSDL:** Microsoft SQL Server 2025 Developer Edition  
 **Định hướng:** OLTP Database System (SQL-only, vận hành qua Stored Procedures & SSMS)
 
 ---
