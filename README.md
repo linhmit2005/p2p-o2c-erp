@@ -1,6 +1,6 @@
-# Mini ERP - Hệ thống Cơ sở dữ liệu OLTP bằng SQL Server
+# Purchase-to-Pay & Order-to-Cash ERP Database
 
-Mini ERP là dự án cơ sở dữ liệu quan hệ thuần SQL dành cho một công ty thương mại. Dự án bao gồm mua hàng, bán hàng, kho hàng, công nợ phải thu, công nợ phải trả, bảo mật, kiểm toán và báo cáo vận hành.
+Hệ thống cơ sở dữ liệu giao dịch (OLTP) xây dựng hoàn toàn bằng T-SQL trên SQL Server, mô phỏng nghiệp vụ lõi của một công ty thương mại thiết bị công nghệ: mua hàng, bán hàng, quản lý kho, công nợ phải thu và phải trả.
 
 ## Công nghệ
 
